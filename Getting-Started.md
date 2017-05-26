@@ -1,5 +1,5 @@
 # Create your account and profile
-Upload pic and bio
+The first thing you should do is make sure your profile is complete with recent photo and bio. 
 
 # Get your project started!
 To get started collaborating and working on projects, see our [[Manage your project]] section of the Wiki.
