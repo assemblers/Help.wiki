@@ -15,4 +15,4 @@ For universities and other learning institutions, it can serve as a great tool f
 It is also a tool for any collective like coworking, accelerators and incubators.
 
 # Feedback
-If you have it leave it here _____
+If you have it [leave it here on our support form.](https://elburz.typeform.com/to/fAdpqj)
