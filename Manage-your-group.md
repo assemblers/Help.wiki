@@ -1,4 +1,8 @@
-# How can I start a group?
+# Join a group
+Find a group of people with similar interests
+
+# Create a group
+Make a group for your school, co-working space, etc.
 
 # How can I invite someone to join my group?
 
