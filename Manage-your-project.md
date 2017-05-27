@@ -34,6 +34,19 @@ For template boards and inspiration on how to setup your project boards, [Trello
 Once you have your board setup and your team invited, [here are some best practices to get the most out of Trello.](http://blog.trello.com/trello-board-best-practices).
 
 # Setup Google Drive
+Google Drive is integrated into all Google account and is a great way to manage project files and documents. It is free and features some of the best real-time document collaboration features, where multiple people can work on the same document at the same time. Google Drive includes:
+
+* Google Docs for creating editing text documents
+* Google Sheets for creating and editing spreadsheets
+* Google Slides for creating and editing slides and presentations 
+
+If you have a Gmail or G Suite account then you will already have a Google Drive account. 
+
+1. [Sign up for a Google account if you don’t already have one](https://accounts.google.com/signup)
+2. [Create a new folder on Google Drive for your project](https://support.google.com/drive/answer/2375091?co=GENIE.Platform%3DDesktop&hl=en)
+3. [Share the folder with specific people working on the project through their email or create a “Shareable link” to the project folder](https://support.google.com/drive/answer/7166529?co=GENIE.Platform%3DDesktop&hl=en)
+
+You can create new Docs, Sheets, or Slides when you’re inside the Google Drive folder by clicking on the **+** button in the top left, and selecting an option from the drop down menu.
 
 # Manage project state
 Something about draft and published
