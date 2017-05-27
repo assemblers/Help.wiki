@@ -1,8 +1,11 @@
 # Create your account and profile
-The first thing you should do is make sure your profile is complete with recent photo and bio. 
+The first thing you should do is make your profile complete with a recent headshot, bio, and some information about yourself. 
+- fill out how here
+-
 
-# Get your project started!
-To get started collaborating and working on projects, see our [[Manage your project]] section of the Wiki.
 
-# Meet makers with similar interests!
-Meeting fellow makers is a rewarding process. See the [[Manage your group]] section of the Wiki.
+# Join a project!
+In Assemble.rs, collaborators work together on **projects**. To start collaborating and working on projects, see our [[Manage your project]] section of the Wiki.
+
+# Join a group!
+You can meet fellow makers while working on projects or within a **group**. A **group** gathers both projects and makers with a similar interest and helps them collaborate together. See the [[Manage your group]] section of the Wiki.
