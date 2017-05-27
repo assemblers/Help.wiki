@@ -7,11 +7,23 @@ Starting a project is simple.   Follow this link here START A PROJECT (link), fi
 ## What if I don't know what skills, materials, or resources I need?
 Don’t worry if you don’t have all the information at hand, you can always add or modify your project later as you move along!  It’s a work-in-progress!
 
+
 # Setup Facebook Group
-How to setup Facebook group
+Facebook is used everyday by millions people. This makes it an easy-to-choose communication platform for your Assemble.rs project or group. It is free to make a Facebook Group and it allows you to co-ordinate status updates, create events, communicate with collaborators, and share files.
+
+1. [Create a new Facebook Group](https://www.facebook.com/help/167970719931213?helpref=about_content)
+2. [Invite the members of your Assemble.rs project or group to the Facebook Group](https://www.facebook.com/help/162550990475119?helpref=related)
+3. Get making! You can use your new Facebook Group the same way you use Facebook everyday.
+
+If you need more advanced setting help, please the links below:
+* [Create and manage a group help page](https://www.facebook.com/help/1686671141596230/?helpref=hc_fnav)
+* [Join and interact with groups help page](https://www.facebook.com/help/1210322209008185/?helpref=hc_fnav)
+
 
 # Setup Trello board
 How to setup Trello to PM it
+
+# Setup Google Drive
 
 # Manage project state
 Something about draft and published
