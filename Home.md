@@ -1,4 +1,4 @@
-Logo goes here.
+[[https://github.com/assemblers/Help/blob/master/logo.png]]
 
 # What is Assemble.rs?
 Assemble.rs is a platform that brings together idea discovery, team building, project management integration and analytics. It allows you and others to start, explore and exchange ideas, resources, materials and knowledge to get your initiatives off the ground! 
